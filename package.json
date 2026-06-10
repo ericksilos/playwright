@@ -1,0 +1,24 @@
+{
+  "name": "cucumber-playwright-javascript",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automation framework using cucumber playwright and JavaScript language.",
+  "main": "index.js",
+  "scripts": {
+    "test:facebook": "cucumber-js playwright/features/facebook.feature --require playwright/step-definitions/**/*.js --require playwright/support/hooks.js --tags @smoke"
+  },
+  
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "12.6.0",
+    "playwright": "1.58.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "cucumber-html-reporter": "7.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
